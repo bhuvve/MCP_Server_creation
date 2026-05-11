@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Bhuvan Server": {
+      "command": "C:\\Users\\infra\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "args": [
+        "D:\\Testing\\MCP\\server.py"
+      ],
+      "cwd": "D:\\Testing\\MCP",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
