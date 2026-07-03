@@ -1,1 +1,6 @@
 fastmcp>=2.14.5
+httpx>=0.28.1
+langchain[openai]>=1.0.0
+langchain-mcp-adapters>=0.3.0
+langgraph>=1.0.0
+python-dotenv>=1.0.1

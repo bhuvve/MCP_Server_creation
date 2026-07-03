@@ -58,6 +58,58 @@ http://127.0.0.1:8000/health
 python client_example.py
 ```
 
+## Ask With LangChain + OpenAI
+
+Create `.env` from the example file, then add your real OpenAI key:
+
+```bash
+cp .env.example .env
+```
+
+On Windows CMD:
+
+```bat
+copy .env.example .env
+```
+
+The file should contain:
+
+```env
+OPENAI_API_KEY=your_api_key_here
+OPENAI_MODEL=gpt-5.5
+MCP_URL=http://127.0.0.1:8000/mcp
+```
+
+Install the client dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the MCP server in one terminal:
+
+```bash
+python server.py
+```
+
+Ask the LangChain agent a question in another terminal:
+
+```bash
+python client_example.py "Which bookstore customers have sample rows?"
+```
+
+Or run it interactively:
+
+```bash
+python client_example.py
+```
+
+If you are using a Cloudflare quick tunnel, set `MCP_URL` to your public tunnel endpoint with `/mcp` at the end:
+
+```env
+MCP_URL=https://your-random-name.trycloudflare.com/mcp
+```
+
 For a remote server:
 
 ```bash
