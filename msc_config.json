@@ -1,11 +1,8 @@
 {
   "mcpServers": {
-    "Bhuvan Server": {
-      "command": "C:\\Users\\infra\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
-      "args": [
-        "D:\\Testing\\MCP\\server.py"
-      ],
-      "cwd": "D:\\Testing\\MCP",
+    "SQLite Multi-DB Demo MCP": {
+      "url": "http://<EC2_PUBLIC_IPV4>:8000/mcp",
+      "transport": "http",
       "disabled": false,
       "autoApprove": []
     }
